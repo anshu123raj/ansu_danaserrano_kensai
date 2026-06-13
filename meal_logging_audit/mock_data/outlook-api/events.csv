@@ -1,0 +1,6 @@
+id,subject,organizer_name,organizer_address,location,start_date,end_date,is_all_day,is_online,attendees
+evt-4001,Gen Med Ward Shift,Dr. James Park,james.park@stonebridge.org,Stonebridge Team B Room,2026-10-20T06:30:00-06:00,2026-10-20T18:00:00-06:00,false,false,dana.serrano@Finthesiss.ai;luis.escobar@gmail.com
+evt-4002,Gen Med Ward Shift,Dr. James Park,james.park@stonebridge.org,Stonebridge Team B Room,2026-10-21T06:30:00-06:00,2026-10-21T18:00:00-06:00,false,false,dana.serrano@Finthesiss.ai;luis.escobar@gmail.com
+evt-4003,Gen Med Call Day,Dr. James Park,james.park@stonebridge.org,Stonebridge Wards & ER,2026-10-22T06:30:00-06:00,2026-10-22T22:00:00-06:00,false,false,dana.serrano@Finthesiss.ai
+evt-4004,Post-Call Recovery,Dr. Kevin O'Brien,kevin.obrien@gmail.com,Off-site,2026-10-23T08:00:00-06:00,2026-10-23T17:00:00-06:00,false,false,dana.serrano@Finthesiss.ai
+evt-4005,Abuelita Rosa Weekly Call,Carmen Serrano,carmen.serrano@gmail.com,FaceTime,2026-10-25T10:00:00-06:00,2026-10-25T11:00:00-06:00,false,true,dana.serrano@Finthesiss.ai;valeria.serrano@gmail.com

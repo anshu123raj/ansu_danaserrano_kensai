@@ -1,0 +1,8 @@
+Stonebridge Healthcare Cafeteria
+Weekly Special Nutritional Information (Standard vs. Heart-Healthy Option)
+
+Item: Chipotle Chicken Burrito Bowl (Hospital Edition)
+Our cafeteria prepares a special low-sodium version of the popular Chipotle Burrito Bowl for patients and staff on restricted diets.
+- Standard Recipe: 665 kcal, 22g fat, 60g carbs, 50g protein, 1695mg sodium (This is the value logged in general commercial databases like MyFitnessPal).
+- Heart-Healthy / Low-Sodium Recipe: 580 kcal, 18g fat, 58g carbs, 48g protein, 850mg sodium.
+Note: Cafeteria receipts show the code 'CHIPB-LS' for the low-sodium version and 'CHIPB-ST' for the standard recipe. Our hospital staff default to CHIPB-LS unless standard is explicitly requested. Our cashier receipts default to CHIPB-LS for resident accounts.

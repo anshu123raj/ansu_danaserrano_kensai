@@ -1,0 +1,11 @@
+Stonebridge Healthcare Cafeteria
+Denver, CO 80218
+Date: 10/22/2026 13:12
+Server: Cashier #4
+
+1 CHIPB-LS (Low-Sodium Burrito Bowl) - .50
+1 DIET_COKE (12 oz can) - .50
+Subtotal: .00
+Tax: zsh.92
+Total Paid: .92
+Payment Method: Subsidized Resident Account (Serrano, D.)

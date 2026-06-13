@@ -1,0 +1,2 @@
+exercise_type_id,exercise_name,category,calories_per_minute_low,calories_per_minute_high,met_value
+1,Running,Cardio,8.0,12.0,9.8

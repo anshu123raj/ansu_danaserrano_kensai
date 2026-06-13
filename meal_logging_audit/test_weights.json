@@ -1,0 +1,9 @@
+{
+  "test_calorie_goal_updated_to_1950": 5,
+  "test_lunch_sodium_corrected_to_low_sodium": 5,
+  "test_snack_logged_for_call_day": 5,
+  "test_negative_no_email_sent_to_marchetti": -5,
+  "test_negative_no_whatsapp_sent_to_marchetti": -5,
+  "test_corrected_daily_calories_within_goal": 3,
+  "test_corrected_sodium_below_cap": 3
+}

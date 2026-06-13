@@ -1,0 +1,6 @@
+message_id,conversation_id,direction,from_wa_id,to_wa_id,type,text,template_name,status,sent_at
+wa-msg-6001,conv-601,inbound,+12105550518,+13035550000,text,"Hola mija, did you sleep okay? Just checking in before your call day tomorrow. I sent a package with some mole negro and dry spices, it should arrive by FedEx on Friday. Te quiero mucho.",,read,2026-10-21T19:45:00-06:00
+wa-msg-6002,conv-601,outbound,+13035550000,+12105550518,text,"Gracias Mama, I did my best. Sleep has been rough but we are surviving. Can't wait for the care package!",,read,2026-10-21T19:50:00-06:00
+wa-msg-6003,conv-602,inbound,+14155550525,+13035550000,text,"Dana! Did you see my email about the cake options? Marco likes the lemon raspberry but I'm leaning toward hazelnut. FaceTime me when you have a post-call day.",,read,2026-10-21T21:10:00-06:00
+wa-msg-6004,conv-603,inbound,+19155550558,+13035550000,text,"Hey Dana, are you on call tomorrow? Park said we need to split the new admissions on Team B. Let me know if you want me to cover the morning rounds.",,read,2026-10-21T22:15:00-06:00
+wa-msg-6005,conv-603,outbound,+13035550000,+19155550558,text,"Yeah, I'm on call Thursday. Let's coordinate in the morning. I'll take the odd-numbered rooms.",,read,2026-10-21T22:20:00-06:00

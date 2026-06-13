@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, document]
+l1: health_wellness
+l2: nutrition_meal_logging_documentation
+task_type: multimodal_reconciliation
+required_apis: [myfitnesspal, outlook, whatsapp]
+distractor_apis: [strava, spotify]

@@ -1,0 +1,4 @@
+conversation_id,wa_id,started_at,last_message_at,origin,within_24h_window
+conv-601,+12105550518,2026-10-21T19:40:00-06:00,2026-10-21T19:50:00-06:00,inbound,true
+conv-602,+14155550525,2026-10-21T21:05:00-06:00,2026-10-21T21:10:00-06:00,inbound,true
+conv-603,+19155550558,2026-10-21T22:10:00-06:00,2026-10-21T22:20:00-06:00,inbound,true
